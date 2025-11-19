@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="top.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\top.cpp"/>
+    <originFiles name="squeeze_weights_data.txt" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\squeeze_weights_data.txt"/>
+    <originFiles name="squeeze_relu.h" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\squeeze_relu.h"/>
+    <originFiles name="squeeze_relu.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\squeeze_relu.cpp"/>
+    <originFiles name="squeeze_conv.h" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\squeeze_conv.h"/>
+    <originFiles name="squeeze_conv.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\squeeze_conv.cpp"/>
+    <originFiles name="squeeze_bias_data.txt" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\squeeze_bias_data.txt"/>
+    <originFiles name="expand_relu2.h" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_relu2.h"/>
+    <originFiles name="expand_relu2.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_relu2.cpp"/>
+    <originFiles name="expand_relu1.h" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_relu1.h"/>
+    <originFiles name="expand_relu1.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_relu1.cpp"/>
+    <originFiles name="expand_conv_cat.h" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv_cat.h"/>
+    <originFiles name="expand_conv_cat.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv_cat.cpp"/>
+    <originFiles name="expand_conv2_weights_data.txt" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv2_weights_data.txt"/>
+    <originFiles name="expand_conv2_bias_data.txt" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv2_bias_data.txt"/>
+    <originFiles name="expand_conv2.h" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv2.h"/>
+    <originFiles name="expand_conv2.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv2.cpp"/>
+    <originFiles name="expand_conv1_weights_data.txt" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv1_weights_data.txt"/>
+    <originFiles name="expand_conv1_bias_data.txt" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv1_bias_data.txt"/>
+    <originFiles name="expand_conv1.h" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv1.h"/>
+    <originFiles name="expand_conv1.cpp" path="C:\Users\xiaozhe\Desktop\hlsllm\fire\sys\expand_conv1.cpp"/>
+  </source>
+  <testbench/>
+</autopilotfilemapping:AutoPilotFileMapping>

@@ -1,0 +1,175 @@
+
+
+================================================================
+== Vivado HLS Report for 'expand_conv_concat'
+================================================================
+* Date:           Fri May  2 00:46:11 2025
+
+* Version:        2019.2 (Build 2704478 on Wed Nov 06 22:10:23 MST 2019)
+* Project:        prj
+* Solution:       solution1
+* Product family: zynquplus
+* Target device:  xczu9eg-ffvb1156-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  | 10.00 ns | 4.332 ns |   1.25 ns  |
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+--------+--------+---------+
+    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline|
+    |   min   |   max   |    min   |    max   |   min  |   max  |   Type  |
+    +---------+---------+----------+----------+--------+--------+---------+
+    |   147458|   147458| 1.475 ms | 1.475 ms |  147458|  147458|   none  |
+    +---------+---------+----------+----------+--------+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +----------+---------+---------+----------+-----------+-----------+--------+----------+
+        |          |  Latency (cycles) | Iteration|  Initiation Interval  |  Trip  |          |
+        | Loop Name|   min   |   max   |  Latency |  achieved |   target  |  Count | Pipelined|
+        +----------+---------+---------+----------+-----------+-----------+--------+----------+
+        |- Loop 1  |   147456|   147456|         2|          1|          1|  147456|    yes   |
+        +----------+---------+---------+----------+-----------+-----------+--------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 2
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 4
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 2, States = { 2 3 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 4 3 
+3 --> 2 
+4 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.65>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "call void (...)* @_ssdm_op_SpecInterface(float* %out_V, [8 x i8]* @ap_fifo_str, i32 0, i32 0, [1 x i8]* @p_str, i32 0, i32 0, [1 x i8]* @p_str, [1 x i8]* @p_str, [1 x i8]* @p_str, i32 2, i32 2, i32 16, i32 16, [1 x i8]* @p_str, [1 x i8]* @p_str)"   --->   Operation 5 'specinterface' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "call void (...)* @_ssdm_op_SpecInterface(float* %in1_V, [8 x i8]* @ap_fifo_str, i32 0, i32 0, [1 x i8]* @p_str, i32 0, i32 0, [1 x i8]* @p_str, [1 x i8]* @p_str, [1 x i8]* @p_str, i32 2, i32 2, i32 16, i32 16, [1 x i8]* @p_str, [1 x i8]* @p_str)"   --->   Operation 6 'specinterface' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "call void (...)* @_ssdm_op_SpecInterface(float* %in0_V, [8 x i8]* @ap_fifo_str, i32 0, i32 0, [1 x i8]* @p_str, i32 0, i32 0, [1 x i8]* @p_str, [1 x i8]* @p_str, [1 x i8]* @p_str, i32 2, i32 2, i32 16, i32 16, [1 x i8]* @p_str, [1 x i8]* @p_str)"   --->   Operation 7 'specinterface' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.65ns)   --->   "br label %.preheader.0" [expand_conv_cat.cpp:14]   --->   Operation 8 'br' <Predicate = true> <Delay = 0.65>
+
+State 2 <SV = 1> <Delay = 1.39>
+ST_2 : Operation 9 [1/1] (0.00ns)   --->   "%indvar_flatten = phi i18 [ 0, %.preheader6.preheader.0 ], [ %add_ln14_1, %hls_label_0_end ]" [expand_conv_cat.cpp:14]   --->   Operation 9 'phi' 'indvar_flatten' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 10 [1/1] (0.00ns)   --->   "%c_0_0 = phi i7 [ 0, %.preheader6.preheader.0 ], [ %select_ln14, %hls_label_0_end ]" [expand_conv_cat.cpp:14]   --->   Operation 10 'phi' 'c_0_0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 11 [1/1] (0.00ns)   --->   "%idx_0_0 = phi i12 [ 0, %.preheader6.preheader.0 ], [ %select_ln15, %hls_label_0_end ]" [expand_conv_cat.cpp:15]   --->   Operation 11 'phi' 'idx_0_0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 12 [1/1] (1.08ns)   --->   "%icmp_ln14 = icmp eq i18 %indvar_flatten, -114688" [expand_conv_cat.cpp:14]   --->   Operation 12 'icmp' 'icmp_ln14' <Predicate = true> <Delay = 1.08> <Core = "Cmp">   --->   Core 25 'Cmp' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 13 [1/1] (0.87ns)   --->   "%add_ln14_1 = add i18 %indvar_flatten, 1" [expand_conv_cat.cpp:14]   --->   Operation 13 'add' 'add_ln14_1' <Predicate = true> <Delay = 0.87> <Core = "AddSub">   --->   Core 14 'AddSub' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 14 [1/1] (0.00ns)   --->   "br i1 %icmp_ln14, label %2, label %hls_label_0_begin" [expand_conv_cat.cpp:14]   --->   Operation 14 'br' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 15 [1/1] (0.77ns)   --->   "%add_ln14 = add i7 %c_0_0, 1" [expand_conv_cat.cpp:14]   --->   Operation 15 'add' 'add_ln14' <Predicate = (!icmp_ln14)> <Delay = 0.77> <Core = "AddSub">   --->   Core 14 'AddSub' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 16 [1/1] (0.00ns)   --->   "%tmp = call i2 @_ssdm_op_PartSelect.i2.i7.i32.i32(i7 %add_ln14, i32 5, i32 6)" [expand_conv_cat.cpp:18]   --->   Operation 16 'partselect' 'tmp' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_2 : Operation 17 [1/1] (0.44ns)   --->   "%icmp_ln18 = icmp eq i2 %tmp, 0" [expand_conv_cat.cpp:18]   --->   Operation 17 'icmp' 'icmp_ln18' <Predicate = (!icmp_ln14)> <Delay = 0.44> <Core = "Cmp">   --->   Core 25 'Cmp' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 18 [1/1] (0.00ns)   --->   "%tmp_36 = call i2 @_ssdm_op_PartSelect.i2.i7.i32.i32(i7 %c_0_0, i32 5, i32 6)" [expand_conv_cat.cpp:18]   --->   Operation 18 'partselect' 'tmp_36' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_2 : Operation 19 [1/1] (0.44ns)   --->   "%icmp_ln18_1 = icmp eq i2 %tmp_36, 0" [expand_conv_cat.cpp:18]   --->   Operation 19 'icmp' 'icmp_ln18_1' <Predicate = (!icmp_ln14)> <Delay = 0.44> <Core = "Cmp">   --->   Core 25 'Cmp' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 20 [1/1] (0.97ns)   --->   "%icmp_ln15 = icmp eq i12 %idx_0_0, -1792" [expand_conv_cat.cpp:15]   --->   Operation 20 'icmp' 'icmp_ln15' <Predicate = (!icmp_ln14)> <Delay = 0.97> <Core = "Cmp">   --->   Core 25 'Cmp' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 21 [1/1] (0.17ns)   --->   "%select_ln18 = select i1 %icmp_ln15, i1 %icmp_ln18, i1 %icmp_ln18_1" [expand_conv_cat.cpp:18]   --->   Operation 21 'select' 'select_ln18' <Predicate = (!icmp_ln14)> <Delay = 0.17> <Core = "Sel">   --->   Core 26 'Sel' <Latency = 0> <II = 1> <Delay = 0.37> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 22 [1/1] (0.36ns)   --->   "%select_ln14 = select i1 %icmp_ln15, i7 %add_ln14, i7 %c_0_0" [expand_conv_cat.cpp:14]   --->   Operation 22 'select' 'select_ln14' <Predicate = (!icmp_ln14)> <Delay = 0.36> <Core = "Sel">   --->   Core 26 'Sel' <Latency = 0> <II = 1> <Delay = 0.37> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 23 [1/1] (0.00ns)   --->   "br i1 %select_ln18, label %0, label %1" [expand_conv_cat.cpp:18]   --->   Operation 23 'br' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_2 : Operation 24 [1/1] (0.80ns)   --->   "%add_ln15 = add i12 %idx_0_0, 1" [expand_conv_cat.cpp:15]   --->   Operation 24 'add' 'add_ln15' <Predicate = (!icmp_ln14)> <Delay = 0.80> <Core = "AddSub">   --->   Core 14 'AddSub' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 25 [1/1] (0.37ns)   --->   "%select_ln15 = select i1 %icmp_ln15, i12 1, i12 %add_ln15" [expand_conv_cat.cpp:15]   --->   Operation 25 'select' 'select_ln15' <Predicate = (!icmp_ln14)> <Delay = 0.37> <Core = "Sel">   --->   Core 26 'Sel' <Latency = 0> <II = 1> <Delay = 0.37> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+
+State 3 <SV = 2> <Delay = 4.33>
+ST_3 : Operation 26 [1/1] (0.00ns)   --->   "%empty = call i32 (...)* @_ssdm_op_SpecLoopTripCount(i64 147456, i64 147456, i64 147456)"   --->   Operation 26 'speclooptripcount' 'empty' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%tmp_s = call i32 (...)* @_ssdm_op_SpecRegionBegin([12 x i8]* @p_str58)" [expand_conv_cat.cpp:15]   --->   Operation 27 'specregionbegin' 'tmp_s' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_3 : Operation 28 [1/1] (0.00ns)   --->   "call void (...)* @_ssdm_op_SpecPipeline(i32 1, i32 1, i32 1, i32 0, [1 x i8]* @p_str159) nounwind" [expand_conv_cat.cpp:16]   --->   Operation 28 'specpipeline' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_3 : Operation 29 [1/1] (1.83ns)   --->   "%tmp_38 = call float @_ssdm_op_Read.ap_fifo.volatile.floatP(float* %in1_V)" [expand_conv_cat.cpp:21]   --->   Operation 29 'read' 'tmp_38' <Predicate = (!icmp_ln14 & !select_ln18)> <Delay = 1.83> <Core = "FIFO">   --->   Core 32 'FIFO' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_3 : Operation 30 [1/1] (0.65ns)   --->   "br label %hls_label_0_end"   --->   Operation 30 'br' <Predicate = (!icmp_ln14 & !select_ln18)> <Delay = 0.65>
+ST_3 : Operation 31 [1/1] (1.83ns)   --->   "%tmp_37 = call float @_ssdm_op_Read.ap_fifo.volatile.floatP(float* %in0_V)" [expand_conv_cat.cpp:19]   --->   Operation 31 'read' 'tmp_37' <Predicate = (!icmp_ln14 & select_ln18)> <Delay = 1.83> <Core = "FIFO">   --->   Core 32 'FIFO' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_3 : Operation 32 [1/1] (0.65ns)   --->   "br label %hls_label_0_end" [expand_conv_cat.cpp:20]   --->   Operation 32 'br' <Predicate = (!icmp_ln14 & select_ln18)> <Delay = 0.65>
+ST_3 : Operation 33 [1/1] (0.00ns)   --->   "%tmp_32 = phi float [ %tmp_37, %0 ], [ %tmp_38, %1 ]"   --->   Operation 33 'phi' 'tmp_32' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_3 : Operation 34 [1/1] (1.83ns)   --->   "call void @_ssdm_op_Write.ap_fifo.volatile.floatP(float* %out_V, float %tmp_32)" [expand_conv_cat.cpp:23]   --->   Operation 34 'write' <Predicate = (!icmp_ln14)> <Delay = 1.83> <Core = "FIFO">   --->   Core 32 'FIFO' <Latency = 0> <II = 1> <Delay = 1.83> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_3 : Operation 35 [1/1] (0.00ns)   --->   "%empty_35 = call i32 (...)* @_ssdm_op_SpecRegionEnd([12 x i8]* @p_str58, i32 %tmp_s)" [expand_conv_cat.cpp:24]   --->   Operation 35 'specregionend' 'empty_35' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+ST_3 : Operation 36 [1/1] (0.00ns)   --->   "br label %.preheader.0" [expand_conv_cat.cpp:15]   --->   Operation 36 'br' <Predicate = (!icmp_ln14)> <Delay = 0.00>
+
+State 4 <SV = 2> <Delay = 0.00>
+ST_4 : Operation 37 [1/1] (0.00ns)   --->   "ret void" [expand_conv_cat.cpp:27]   --->   Operation 37 'ret' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10ns, clock uncertainty: 1.25ns.
+
+ <State 1>: 0.656ns
+The critical path consists of the following:
+	multiplexor before 'phi' operation ('indvar_flatten', expand_conv_cat.cpp:14) with incoming values : ('add_ln14_1', expand_conv_cat.cpp:14) [9]  (0.656 ns)
+
+ <State 2>: 1.4ns
+The critical path consists of the following:
+	'phi' operation ('c_0_0', expand_conv_cat.cpp:14) with incoming values : ('select_ln14', expand_conv_cat.cpp:14) [10]  (0 ns)
+	'add' operation ('add_ln14', expand_conv_cat.cpp:14) [16]  (0.773 ns)
+	'icmp' operation ('icmp_ln18', expand_conv_cat.cpp:18) [19]  (0.446 ns)
+	'select' operation ('select_ln18', expand_conv_cat.cpp:18) [23]  (0.179 ns)
+
+ <State 3>: 4.33ns
+The critical path consists of the following:
+	fifo read on port 'in1_V' (expand_conv_cat.cpp:21) [29]  (1.84 ns)
+	multiplexor before 'phi' operation ('tmp') with incoming values : ('tmp', expand_conv_cat.cpp:21) ('tmp', expand_conv_cat.cpp:19) [35]  (0.656 ns)
+	'phi' operation ('tmp') with incoming values : ('tmp', expand_conv_cat.cpp:21) ('tmp', expand_conv_cat.cpp:19) [35]  (0 ns)
+	fifo write on port 'out_V' (expand_conv_cat.cpp:23) [36]  (1.84 ns)
+
+ <State 4>: 0ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

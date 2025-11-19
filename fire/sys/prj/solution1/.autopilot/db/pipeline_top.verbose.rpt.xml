@@ -1,0 +1,165 @@
+<profile>
+
+<section name = "Vivado HLS Report for 'pipeline_top'" level="0">
+<item name = "Date">Fri May  2 00:46:58 2025
+</item>
+<item name = "Version">2019.2 (Build 2704478 on Wed Nov 06 22:10:23 MST 2019)</item>
+<item name = "Project">prj</item>
+<item name = "Solution">solution1</item>
+<item name = "Product family">zynquplus</item>
+<item name = "Target device">xczu9eg-ffvb1156-2-e</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 8.419 ns, 1.25 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">335494, 335494, 3.355 ms, 3.355 ms, 229703, 229703, dataflow</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="expand_conv2_U0">expand_conv2, 229702, 229702, 2.297 ms, 2.297 ms, 229702, 229702, none</column>
+<column name="expand_conv1_U0">expand_conv1, 224550, 224550, 2.245 ms, 2.245 ms, 224550, 224550, none</column>
+<column name="squeeze_conv_U0">squeeze_conv, 166342, 166342, 1.663 ms, 1.663 ms, 166342, 166342, none</column>
+<column name="squeeze_relu_U0">squeeze_relu, 73731, 73731, 0.737 ms, 0.737 ms, 73731, 73731, none</column>
+<column name="expand_relu1_U0">expand_relu1, 73731, 73731, 0.737 ms, 0.737 ms, 73731, 73731, none</column>
+<column name="expand_relu2_U0">expand_relu2, 73731, 73731, 0.737 ms, 0.737 ms, 73731, 73731, none</column>
+<column name="expand_conv_concat_U0">expand_conv_concat, 147458, 147458, 1.475 ms, 1.475 ms, 147458, 147458, none</column>
+<column name="pack_output_U0">pack_output, 147459, 147459, 1.475 ms, 1.475 ms, 147459, 147459, none</column>
+<column name="Loop_1_proc57_U0">Loop_1_proc57, 73730, 73730, 0.737 ms, 0.737 ms, 73730, 73730, none</column>
+<column name="duplicate_stream_U0">duplicate_stream, 73730, 73730, 0.737 ms, 0.737 ms, 73730, 73730, none</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP48E, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 4, -</column>
+<column name="FIFO">0, -, 50, 440, -</column>
+<column name="Instance">1122, 1840, 214680, 171834, 0</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, -, -, -</column>
+<column name="Register">-, -, -, -, -</column>
+<specialColumn name="Available">1824, 2520, 548160, 274080, 0</specialColumn>
+<specialColumn name="Utilization (%)">61, 73, 39, 62, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP48E, FF, LUT, URAM</keys>
+<column name="Loop_1_proc57_U0">Loop_1_proc57, 0, 0, 57, 137, 0</column>
+<column name="duplicate_stream_U0">duplicate_stream, 0, 0, 25, 144, 0</column>
+<column name="expand_conv1_U0">expand_conv1, 448, 224, 35569, 29504, 0</column>
+<column name="expand_conv2_U0">expand_conv2, 450, 1504, 160094, 121503, 0</column>
+<column name="expand_conv_concat_U0">expand_conv_concat, 0, 0, 46, 265, 0</column>
+<column name="expand_relu1_U0">expand_relu1, 0, 0, 125, 279, 0</column>
+<column name="expand_relu2_U0">expand_relu2, 0, 0, 124, 270, 0</column>
+<column name="pack_output_U0">pack_output, 0, 0, 28, 156, 0</column>
+<column name="pipeline_top_CTRL_s_axi_U">pipeline_top_CTRL_s_axi, 0, 0, 36, 40, 0</column>
+<column name="squeeze_conv_U0">squeeze_conv, 224, 112, 18451, 19257, 0</column>
+<column name="squeeze_relu_U0">squeeze_relu, 0, 0, 125, 279, 0</column>
+</table>
+</item>
+<item name = "DSP48E"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+<column name="concat2pack_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="e1conv2relu_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="e1relu2cat_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="e2conv2relu_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="e2relu2cat_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="in_data_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="sc2sr_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="sr2e1_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="sr2e2_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+<column name="sr_dup_stream_V_U">0, 5, 0, -, 2, 32, 64</column>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP48E, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="ap_idle">and, 0, 0, 2, 1, 1</column>
+<column name="duplicate_stream_U0_start_full_n">and, 0, 0, 2, 1, 1</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="s_axi_CTRL_AWVALID">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_AWREADY">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_AWADDR">in, 4, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WVALID">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WREADY">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WDATA">in, 32, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_WSTRB">in, 4, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_ARVALID">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_ARREADY">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_ARADDR">in, 4, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RVALID">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RREADY">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RDATA">out, 32, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_RRESP">out, 2, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_BVALID">out, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_BREADY">in, 1, s_axi, CTRL, return void</column>
+<column name="s_axi_CTRL_BRESP">out, 2, s_axi, CTRL, return void</column>
+<column name="ap_clk">in, 1, ap_ctrl_hs, pipeline_top, return value</column>
+<column name="ap_rst_n">in, 1, ap_ctrl_hs, pipeline_top, return value</column>
+<column name="interrupt">out, 1, ap_ctrl_hs, pipeline_top, return value</column>
+<column name="in_stream_TDATA">in, 32, axis, in_stream_V_data_V, pointer</column>
+<column name="in_stream_TKEEP">in, 4, axis, in_stream_V_keep_V, pointer</column>
+<column name="in_stream_TSTRB">in, 4, axis, in_stream_V_strb_V, pointer</column>
+<column name="in_stream_TLAST">in, 1, axis, in_stream_V_last_V, pointer</column>
+<column name="in_stream_TVALID">in, 1, axis, in_stream_V_last_V, pointer</column>
+<column name="in_stream_TREADY">out, 1, axis, in_stream_V_last_V, pointer</column>
+<column name="out_stream_TDATA">out, 32, axis, out_stream_V_data_V, pointer</column>
+<column name="out_stream_TKEEP">out, 4, axis, out_stream_V_keep_V, pointer</column>
+<column name="out_stream_TSTRB">out, 4, axis, out_stream_V_strb_V, pointer</column>
+<column name="out_stream_TLAST">out, 1, axis, out_stream_V_last_V, pointer</column>
+<column name="out_stream_TVALID">out, 1, axis, out_stream_V_last_V, pointer</column>
+<column name="out_stream_TREADY">in, 1, axis, out_stream_V_last_V, pointer</column>
+</table>
+</item>
+</section>
+</profile>

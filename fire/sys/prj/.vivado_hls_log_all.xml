@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahJb' is changed to 'expand_conv2_expahJb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:43.584+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahIb' is changed to 'expand_conv2_expahIb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:43.368+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahHb' is changed to 'expand_conv2_expahHb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:43.297+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahGb' is changed to 'expand_conv2_expahGb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:43.229+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahFb' is changed to 'expand_conv2_expahFb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:43.162+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahEb' is changed to 'expand_conv2_expahEb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:43.093+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahDb' is changed to 'expand_conv2_expahDb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:43.022+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahCb' is changed to 'expand_conv2_expahCb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:42.956+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahBb' is changed to 'expand_conv2_expahBb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:42.888+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expahAb' is changed to 'expand_conv2_expahAb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:42.824+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagZb' is changed to 'expand_conv2_expagZb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:41.150+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagYb' is changed to 'expand_conv2_expagYb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:41.092+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagXb' is changed to 'expand_conv2_expagXb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:41.030+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagWb' is changed to 'expand_conv2_expagWb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.966+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagVb' is changed to 'expand_conv2_expagVb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.903+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagUb' is changed to 'expand_conv2_expagUb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.842+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagTb' is changed to 'expand_conv2_expagTb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.781+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagSb' is changed to 'expand_conv2_expagSb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.723+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagRb' is changed to 'expand_conv2_expagRb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.662+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagQb' is changed to 'expand_conv2_expagQb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.602+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagPb' is changed to 'expand_conv2_expagPb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.536+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagOb' is changed to 'expand_conv2_expagOb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.477+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] RTL name 'expand_conv2_expagNb' is changed to 'expand_conv2_expagNb_x' due to conflict." projectName="prj" solutionName="solution1" date="2025-05-02T00:46:40.414+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[0][0]' (expand_conv1.cpp:35)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.437+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[1][0]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.263+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[2][2]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.213+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[1][1]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.202+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[1][2]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.188+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[0][0]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.173+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[0][2]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.159+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[2][1]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.148+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[0][1]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.138+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[2][0]' (expand_conv2.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.125+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'linebuf.val[2]' (expand_conv2.cpp:35)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.112+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'linebuf.val[1]' (expand_conv2.cpp:35)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.100+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false intra dependency for variable 'linebuf.val[2]' (expand_conv2.cpp:35)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.087+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false intra dependency for variable 'linebuf.val[1]' (expand_conv2.cpp:35)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.076+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'linebuf.val[2]' (expand_conv2.cpp:35)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.065+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'linebuf.val[1]' (expand_conv2.cpp:35)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.053+0800" type="Warning"/>
+        <logs message="WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'window.val[0][0]' (squeeze_conv.cpp:36)." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:46.043+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-542] Cannot flatten a loop nest 'InChannelLoop' (expand_conv1.cpp:33:42) in function 'expand_conv1' : &#xD;&#xA;&#xD;&#xA;the outer loop is not a perfect loop." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:06.235+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-542] Cannot flatten a loop nest 'InChannelLoop' (expand_conv2.cpp:34:42) in function 'expand_conv2' : &#xD;&#xA;&#xD;&#xA;the outer loop is not a perfect loop." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:06.141+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-542] Cannot flatten a loop nest 'InChannelLoop' (squeeze_conv.cpp:34:42) in function 'squeeze_conv' : &#xD;&#xA;&#xD;&#xA;the outer loop is not a perfect loop." projectName="prj" solutionName="solution1" date="2025-05-02T00:45:06.037+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-561] Updating loop lower bound from 2 to 1 for loop 'Loop-0-0-0' in function 'expand_conv1'." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.882+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-561] Updating loop upper bound from 2 to 1 for loop 'Loop-0-0-0' in function 'expand_conv1'." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.832+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-561] Updating loop lower bound from 2 to 1 for loop 'Loop-0-0-0' in function 'expand_conv2'." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.816+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-561] Updating loop upper bound from 2 to 1 for loop 'Loop-0-0-0' in function 'expand_conv2'." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.806+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-505] Ignored pipeline directive for loop 'Loop-1.2.1.1.1' (squeeze_conv.cpp:60) because its parent loop or function is pipelined." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.237+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-503] Ignored partial unroll directive for loop 'ConvOuterChannels' (expand_conv1.cpp:75) because its parent loop or function is pipelined." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.140+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-505] Ignored pipeline directive for loop 'Loop-1.2.1.1.1' (expand_conv1.cpp:59) because its parent loop or function is pipelined." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.126+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-505] Ignored pipeline directive for loop 'Loop-1.2.1.1.4.1.1' (expand_conv2.cpp:82) because its parent loop or function is pipelined." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.116+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-503] Ignored partial unroll directive for loop 'ConvOuterChannels' (expand_conv2.cpp:77) because its parent loop or function is pipelined." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.104+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-505] Ignored pipeline directive for loop 'Loop-1.2.1.1.3' (expand_conv2.cpp:61) because its parent loop or function is pipelined." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.093+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-505] Ignore pipeline pragma in Loop whose tripcount is only 1 (squeeze_conv.cpp:82) in function 'squeeze_conv'." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.083+0800" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-505] Ignore pipeline pragma in Loop whose tripcount is only 1 (expand_conv1.cpp:81) in function 'expand_conv1'." projectName="prj" solutionName="solution1" date="2025-05-02T00:44:56.059+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-471] Dataflow form checks found 7 issue(s) in file top.cpp" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:26.210+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 214-114] Since the only kind of statements allowed in a canonical dataflow region are variable declarations and function calls, the compiler may not be able to correctly handle the region: top.cpp:93:5" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:21.526+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body: top.cpp:115:48" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:21.513+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body: top.cpp:115:32" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:21.503+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body: top.cpp:113:48" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:21.492+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body: top.cpp:113:32" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:21.481+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body: top.cpp:110:43" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:21.468+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body: top.cpp:110:27" projectName="prj" solutionName="solution1" date="2025-05-02T00:42:21.459+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-40] Skipped source file 'expand_conv1_bias_data.txt'. Source files must have extensions .c, .C, .cc, .cpp, .c++, .cp, or .cxx." projectName="prj" solutionName="solution1" date="2025-05-02T00:42:16.339+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-40] Skipped source file 'expand_conv1_weights_data.txt'. Source files must have extensions .c, .C, .cc, .cpp, .c++, .cp, or .cxx." projectName="prj" solutionName="solution1" date="2025-05-02T00:42:16.326+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-40] Skipped source file 'expand_conv2_bias_data.txt'. Source files must have extensions .c, .C, .cc, .cpp, .c++, .cp, or .cxx." projectName="prj" solutionName="solution1" date="2025-05-02T00:42:16.314+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-40] Skipped source file 'expand_conv2_weights_data.txt'. Source files must have extensions .c, .C, .cc, .cpp, .c++, .cp, or .cxx." projectName="prj" solutionName="solution1" date="2025-05-02T00:42:16.301+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-40] Skipped source file 'squeeze_bias_data.txt'. Source files must have extensions .c, .C, .cc, .cpp, .c++, .cp, or .cxx." projectName="prj" solutionName="solution1" date="2025-05-02T00:42:16.291+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-40] Skipped source file 'squeeze_weights_data.txt'. Source files must have extensions .c, .C, .cc, .cpp, .c++, .cp, or .cxx." projectName="prj" solutionName="solution1" date="2025-05-02T00:42:16.280+0800" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'pipeline_top_ap_fmul_0_max_dsp_32' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues." projectName="prj" solutionName="solution1" date="2025-05-02T00:49:23.325+0800" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'pipeline_top_ap_fcmp_0_no_dsp_32' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues." projectName="prj" solutionName="solution1" date="2025-05-02T00:49:22.962+0800" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'pipeline_top_ap_fadd_2_full_dsp_32' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues." projectName="prj" solutionName="solution1" date="2025-05-02T00:49:22.326+0800" type="Warning"/>
+      </packageLog>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

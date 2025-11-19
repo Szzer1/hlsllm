@@ -1,0 +1,1 @@
+nohup vivado_hls -f /home/edalab1/llm4eda/hls/hlsllm/fire/sys/prj/solution1/script.tcl >> hls.log 2>&1 &

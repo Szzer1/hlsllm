@@ -1,0 +1,161 @@
+
+
+================================================================
+== Vivado HLS Report for 'pack_output'
+================================================================
+* Date:           Fri May  2 00:46:57 2025
+
+* Version:        2019.2 (Build 2704478 on Wed Nov 06 22:10:23 MST 2019)
+* Project:        prj
+* Solution:       solution1
+* Product family: zynquplus
+* Target device:  xczu9eg-ffvb1156-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  | 10.00 ns | 1.838 ns |   1.25 ns  |
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+--------+--------+---------+
+    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline|
+    |   min   |   max   |    min   |    max   |   min  |   max  |   Type  |
+    +---------+---------+----------+----------+--------+--------+---------+
+    |   147459|   147459| 1.475 ms | 1.475 ms |  147459|  147459|   none  |
+    +---------+---------+----------+----------+--------+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +----------+---------+---------+----------+-----------+-----------+--------+----------+
+        |          |  Latency (cycles) | Iteration|  Initiation Interval  |  Trip  |          |
+        | Loop Name|   min   |   max   |  Latency |  achieved |   target  |  Count | Pipelined|
+        +----------+---------+---------+----------+-----------+-----------+--------+----------+
+        |- Loop 1  |   147457|   147457|         3|          1|          1|  147456|    yes   |
+        +----------+---------+---------+----------+-----------+-----------+--------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-------+--------+--------+-----+
+|       Name      | BRAM_18K| DSP48E|   FF   |   LUT  | URAM|
++-----------------+---------+-------+--------+--------+-----+
+|DSP              |        -|      -|       -|       -|    -|
+|Expression       |        -|      -|       0|      81|    -|
+|FIFO             |        -|      -|       -|       -|    -|
+|Instance         |        -|      -|       -|       -|    -|
+|Memory           |        -|      -|       -|       -|    -|
+|Multiplexer      |        -|      -|       -|      75|    -|
+|Register         |        -|      -|      28|       -|    -|
++-----------------+---------+-------+--------+--------+-----+
+|Total            |        0|      0|      28|     156|    0|
++-----------------+---------+-------+--------+--------+-----+
+|Available        |     1824|   2520|  548160|  274080|    0|
++-----------------+---------+-------+--------+--------+-----+
+|Utilization (%)  |        0|      0|   ~0   |   ~0   |    0|
++-----------------+---------+-------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP48E: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+-------+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP48E| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+-------+---+----+------------+------------+
+    |i_fu_95_p2                        |     +    |      0|  0|  25|          18|           1|
+    |ap_block_pp0_stage0_01001         |    and   |      0|  0|   2|           1|           1|
+    |ap_block_state3_io                |    and   |      0|  0|   2|           1|           1|
+    |ap_block_state3_pp0_stage0_iter1  |    and   |      0|  0|   2|           1|           1|
+    |ap_block_state4_io                |    and   |      0|  0|   2|           1|           1|
+    |icmp_ln73_fu_89_p2                |   icmp   |      0|  0|  20|          18|          18|
+    |tmp_last_V_fu_101_p2              |   icmp   |      0|  0|  20|          18|          18|
+    |ap_block_pp0_stage0_11001         |    or    |      0|  0|   2|           1|           1|
+    |ap_block_state1                   |    or    |      0|  0|   2|           1|           1|
+    |ap_enable_pp0                     |    xor   |      0|  0|   2|           1|           2|
+    |ap_enable_reg_pp0_iter1           |    xor   |      0|  0|   2|           2|           1|
+    +----------------------------------+----------+-------+---+----+------------+------------+
+    |Total                             |          |      0|  0|  81|          63|          46|
+    +----------------------------------+----------+-------+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                |  21|          4|    1|          4|
+    |ap_done                  |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter2  |   9|          2|    1|          2|
+    |i_0_reg_78               |   9|          2|   18|         36|
+    |in_stream_V_blk_n        |   9|          2|    1|          2|
+    |out_stream_TDATA_blk_n   |   9|          2|    1|          2|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  75|         16|   24|         50|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +---------------------------------+----+----+-----+-----------+
+    |               Name              | FF | LUT| Bits| Const Bits|
+    +---------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                        |   3|   0|    3|          0|
+    |ap_done_reg                      |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter0          |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1          |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2          |   1|   0|    1|          0|
+    |i_0_reg_78                       |  18|   0|   18|          0|
+    |icmp_ln73_reg_112                |   1|   0|    1|          0|
+    |icmp_ln73_reg_112_pp0_iter1_reg  |   1|   0|    1|          0|
+    |tmp_last_V_reg_121               |   1|   0|    1|          0|
+    +---------------------------------+----+----+-----+-----------+
+    |Total                            |  28|   0|   28|          0|
+    +---------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------+-----+-----+------------+---------------------+--------------+
+|      RTL Ports      | Dir | Bits|  Protocol  |    Source Object    |    C Type    |
++---------------------+-----+-----+------------+---------------------+--------------+
+|ap_clk               |  in |    1| ap_ctrl_hs |     pack_output     | return value |
+|ap_rst               |  in |    1| ap_ctrl_hs |     pack_output     | return value |
+|ap_start             |  in |    1| ap_ctrl_hs |     pack_output     | return value |
+|ap_done              | out |    1| ap_ctrl_hs |     pack_output     | return value |
+|ap_continue          |  in |    1| ap_ctrl_hs |     pack_output     | return value |
+|ap_idle              | out |    1| ap_ctrl_hs |     pack_output     | return value |
+|ap_ready             | out |    1| ap_ctrl_hs |     pack_output     | return value |
+|in_stream_V_dout     |  in |   32|   ap_fifo  |     in_stream_V     |    pointer   |
+|in_stream_V_empty_n  |  in |    1|   ap_fifo  |     in_stream_V     |    pointer   |
+|in_stream_V_read     | out |    1|   ap_fifo  |     in_stream_V     |    pointer   |
+|out_stream_TDATA     | out |   32|    axis    | out_stream_V_data_V |    pointer   |
+|out_stream_TVALID    | out |    1|    axis    | out_stream_V_last_V |    pointer   |
+|out_stream_TREADY    |  in |    1|    axis    | out_stream_V_last_V |    pointer   |
+|out_stream_TLAST     | out |    1|    axis    | out_stream_V_last_V |    pointer   |
+|out_stream_TKEEP     | out |    4|    axis    | out_stream_V_keep_V |    pointer   |
+|out_stream_TSTRB     | out |    4|    axis    | out_stream_V_strb_V |    pointer   |
++---------------------+-----+-----+------------+---------------------+--------------+
+
