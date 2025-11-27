@@ -6,13 +6,13 @@ This repository provides the **HLS implementation of the Fire module**, includin
 
 ```
 fire/
- ├── sys/     # Software reference implementation
- └── hw/      # Hardware HLS implementation and Vivado project
+ ├── sys/     # HLS Kernel
+ └── hw/      # Hardware Vivado project
 ```
 
-## 🚀 Running the Software Implementation (SW)
+## 🚀 Running the HLS Kernel
 
-To run the software-based HLS flow:
+To run the HLS flow:
 
 ```bash
 cd fire/sys
