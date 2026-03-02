@@ -1,4 +1,3 @@
-# DAC1110
 
 This repository provides the **HLS implementation of the Fire module**, including both the HLS implementation and the hardware design (HW). The structure is clean and suitable for integration into larger model or system pipelines.
 
